@@ -1,14 +1,13 @@
 ### Hi there, I'm Dilara 👋
 
-I'm an **M.Sc. Computer Science** student at **Karlsruhe Institute of Technology (KIT)** with a **B.Sc. in Computer Engineering**. I focus on **AI Engineering, NLP, Automatic Speech Recognition (ASR), Computer Vision, and Full-Stack Development**.
-
-🔭 Currently open to **Working Student (Werkstudent)** roles in **Software Engineering** and **AI Engineering** in Germany.
+I'm an **M.Sc. Computer Science** student at **Karlsruhe Institute of Technology (KIT)** with a **B.Sc. in Computer Engineering**. Through three internships and academic research, I have built hands-on experience in **AI Engineering, NLP, Automatic Speech Recognition (ASR), Computer Vision, and Full-Stack Development**—ranging from benchmarking speech models and processing 4,000+ audio files to developing LLM-driven pipelines (achieving 98% accuracy) and production web applications.
 
 ---
 
-#### 🌐 Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dilarakarali)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karali.dilara0657@gmail.com)
+#### 📌 Featured Projects
+* **LLM-Supported BDD Software Artifact Generation** *(Python, Flask, Gemini API, Gherkin)* — Co-developed an automated pipeline generating software requirements, test cases, and UML diagrams from BDD scenarios with 98% accuracy.
+* **Project Management System** *(Java 24, Spring Boot, React, PostgreSQL, Docker)* — Built a full-stack administration portal featuring role-based access control (Spring Security, JWT, BCrypt) and containerized deployment.
+* **Real-Time Face Analysis System** *(Python, PyTorch, YOLOv8, DeepFace, ConvNeXt, Docker)* — Developed a containerized biometric analysis pipeline for real-time age, gender, and emotion estimation.
 
 ---
 
@@ -48,7 +47,6 @@ I'm an **M.Sc. Computer Science** student at **Karlsruhe Institute of Technology
 
 ---
 
-#### 📌 Featured Projects
-* **LLM-Supported BDD Pipeline** *(Python, Flask, Gemini API)* — Automated test case and UML generation from Gherkin scenarios with 98% accuracy.
-* **Project Management System** *(Java 24, Spring Boot, React, Docker)* — Full-stack admin portal with JWT/Spring Security and PostgreSQL.
-* **Real-Time Face Analysis** *(Python, PyTorch, YOLOv8, DeepFace)* — Containerized biometric pipeline for age, gender, and emotion estimation.
+#### 🌐 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dilarakarali)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karali.dilara0657@gmail.com)
